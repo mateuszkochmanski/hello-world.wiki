@@ -1,1 +1,1 @@
-Strona główna Wiki repozytorium
+Strona Wiki repozytorium
