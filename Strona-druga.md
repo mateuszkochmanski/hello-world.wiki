@@ -1,0 +1,1 @@
+Inne informacje przydatne przy pracy z repozytorium
